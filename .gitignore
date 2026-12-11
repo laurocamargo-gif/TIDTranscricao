@@ -1,0 +1,24 @@
+# Saída do PyInstaller (o .exe é gerado pelo Gerar_Executavel.BAT)
+build/
+dist/
+*.spec
+
+# Binários grandes que ficam ao lado do .exe (não vão para o repositório)
+ffmpeg/
+modelo/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Arquivos gerados pelo programa durante o uso
+*_transcricao.txt
+*_transcricao.txt.parcial
+*_ata.pdf
+*.tidata
+
+# Sistema
+Thumbs.db
+desktop.ini

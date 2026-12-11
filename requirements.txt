@@ -1,0 +1,7 @@
+faster-whisper==1.2.1
+ctranslate2==4.8.2
+customtkinter==6.0.0
+anthropic==2.14.0
+reportlab==5.1.2
+psutil==7.2.2
+pyinstaller==6.22.3

@@ -1,0 +1,48 @@
+TID Software - Transcrição de Reuniões
+======================================
+
+Não precisa instalar Python, ffmpeg nem baixar nada.
+A transcrição funciona sem internet. A ata (PDF) precisa de internet.
+
+Como usar
+1. Copie a pasta "TID_Transcricao" inteira para o computador (ex.: Área de Trabalho).
+2. Dê dois cliques em TID_Transcricao.exe (ou arraste um vídeo sobre ele).
+3. Selecione o áudio/vídeo e clique em "Iniciar transcrição" (ou tecle Enter).
+4. O resultado é salvo ao lado do vídeo, como <nome>_transcricao.txt.
+
+Ata da reunião (PDF)
+- Ao terminar a transcrição, clique em "Gerar ata da reunião (PDF)".
+- Ata de várias gravações (ex.: visita de dois dias): clique em "Ata de várias
+  gravações", selecione todos os arquivos (vídeos, áudios e/ou transcrições),
+  dê um nome e confira a data de cada sessão, ajuste a ordem e clique em
+  "Gerar ata única". Os vídeos são transcritos automaticamente antes. A ata sai
+  organizada por dia/sessão, com decisões, ações e pendências consolidadas.
+- Na revisão, cada assunto tem botões ↑ ↓ (mover; ou Alt+↑ / Alt+↓ com o cursor
+  no assunto), + (inserir um novo assunto logo abaixo) e ✕ (excluir).
+- Precisa parar a conferência no meio? Na tela de revisão, clique em "Salvar
+  rascunho" (ou Ctrl+S). Ao fechar, o programa também pergunta se quer salvar.
+  Para continuar depois: "Continuar rascunho" no rodapé da tela inicial, ou dois
+  cliques no arquivo .tidata (escolha abrir com o TID_Transcricao.exe).
+- A IA que redige a ata é escolhida em "Configurar IA" (rodapé):
+  * Minha conta Claude: usa o Claude Code do computador (app Claude para desktop
+    ou Claude Code instalado) com login de uma assinatura Claude. Sem custo por ata.
+    É o padrão quando o Claude Code existe no computador.
+  * Chave de API: para computadores sem Claude Code. Crie a chave em
+    console.anthropic.com (precisa de créditos). Modelo "Econômico (Haiku)",
+    cerca de US$ 0,003 por ata, é o padrão; "Máxima qualidade (Opus)" custa
+    cerca de US$ 0,20 por ata. A chave fica salva criptografada.
+  * Azure (Claude no Microsoft Foundry): para usar a conta Azure da empresa.
+    No portal do Microsoft Foundry, implante um modelo Claude (ex.: Claude
+    Haiku 5.5) e copie da implantação: o Endpoint, a Key e o nome da
+    implantação. Cole os três em "Configurar IA". A cobrança vai para a
+    assinatura Azure; a chave fica salva criptografada.
+- Preencha título, data e participantes (opcionais), revise a ata e gere o PDF.
+  O arquivo é salvo ao lado do vídeo, como <nome>_ata.pdf.
+- Já tem a transcrição? Clique em "Já tenho a transcrição · gerar a ata direto"
+  (ou escolha o arquivo no seletor principal). Aceita .txt deste programa e
+  .vtt/.srt exportados do Teams, Zoom ou Google Meet; o .vtt do Teams traz o
+  nome de quem fala, o que ajuda a IA a definir os responsáveis.
+- Só o TEXTO da transcrição é enviado à IA; o áudio e o vídeo não saem do computador.
+
+Importante: não separe o .exe das pastas "_internal", "ffmpeg" e "modelo".
+Dica: crie um atalho do .exe na Área de Trabalho (botão direito > Enviar para > Área de trabalho).
